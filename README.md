@@ -1,0 +1,1 @@
+# monthly-sales-app-type-2
